@@ -171,7 +171,7 @@ document.getElementById("pushStatus").textContent="On iPhone, install on Home Sc
     const base=available();
     const sportCount=base.filter(e=>["sport","sports"].includes(String(e.type||"").toLowerCase())).length;
     $("sportsBtn").textContent=`🏟 Sports (${sportCount})`;
-    $("dataStatus").textContent=`Loaded ${base.length} events • ${sportCount} sports • ${S.data.week_label}`;
+    $("dataStatus").textContent=`Data revision: ${S.data.generated_at||"unknown"} • Loaded ${base.length} events • ${sportCount} sports • ${S.data.week_label}`;
     const rows=base.filter(e =>
       e.day===S.day &&
       (!S.premium || Number(e.rating)===5) &&
@@ -233,8 +233,7 @@ document.getElementById("pushStatus").textContent="On iPhone, install on Home Sc
           if(!response.ok) throw new Error("HTTP "+response.status);
           const candidate=await response.json();
           if(!candidate||!Array.isArray(candidate.events)) throw new Error("Invalid schedule");
-          data=candidate;
-          break;
+          if(!data || Date.parse(candidate.generated_at||0)>Date.parse(data.generated_at||0)) data=candidate;
         }catch(error){console.warn("Schedule source unavailable",base,error);}
       }
       if(!data) throw new Error("No schedule source available");
