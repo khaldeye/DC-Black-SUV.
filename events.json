@@ -1,6 +1,6 @@
 {
   "week_label": "Nov 30 – Dec 6, 2026",
-  "generated_at": "2026-11-30T01:49:00-05:00",
+  "generated_at": "2026-11-30T18:49:00Z",
   "region": "Washington, DC • Maryland • Northern Virginia",
   "source": "Organizer calendars, venue ticketing, government and secondary event listings",
   "note": "All pickup windows and scores are estimates. Tentative listings require rechecking; no live surge or airport arrival data. National tree lighting may affect access; check official restrictions.",
@@ -156,6 +156,36 @@
       "surge_potential": 3
     },
     {
+      "day": "Wed",
+      "date": "2026-12-02",
+      "name": "Eye Doctors of Washington Holiday Cocktail Party",
+      "address": "Earls Kitchen + Bar, 7902 Tysons One Pl, McLean, VA",
+      "time": "7–9 PM",
+      "pickup": "8:45–9:30 PM (estimated)",
+      "rating": 4,
+      "direct_black": 4,
+      "surge_potential": 2,
+      "type": "gala",
+      "tag": "gala • Black 4/5 • Surge 2/5",
+      "profile": "Secondary listing; invitation only",
+      "source": "https://stayhappening.com/e/edows-2026-holiday-cocktail-party-at-earls-kitchen-bar-E118SB7PIUSNH"
+    },
+    {
+      "day": "Wed",
+      "date": "2026-12-02",
+      "name": "Capital One Center Tree Lighting",
+      "address": "Metro Park, Capital One Center, Tysons, VA",
+      "time": "4–6 PM",
+      "pickup": "5:45–6:30 PM (estimated)",
+      "rating": 3,
+      "direct_black": 2,
+      "surge_potential": 3,
+      "type": "festival",
+      "tag": "festival • Black 2/5 • Surge 3/5",
+      "profile": "Organizer or local authority listed event",
+      "source": "https://www.capitalonecenter.com/events"
+    },
+    {
       "day": "Thu",
       "date": "2026-12-03",
       "time": "5–10 PM",
@@ -231,6 +261,51 @@
       "surge_potential": 2
     },
     {
+      "day": "Thu",
+      "date": "2026-12-03",
+      "name": "NVAA Holiday Gala — A Night in Paris",
+      "address": "The Westin Alexandria Old Town, 400 Courthouse Square, Alexandria, VA",
+      "time": "6–10 PM",
+      "pickup": "9:30–10:45 PM (estimated)",
+      "rating": 5,
+      "direct_black": 5,
+      "surge_potential": 3,
+      "type": "gala",
+      "tag": "gala • Black 5/5 • Surge 3/5",
+      "profile": "Organizer or local authority listed event",
+      "source": "https://nvaaonline.starchapter.com/meetinginfo.php?id=199&ts=1795630467"
+    },
+    {
+      "day": "Thu",
+      "date": "2026-12-03",
+      "name": "Alexandria Chamber Merry Membership",
+      "address": "Daniel O’Connell’s, 112 King St, Alexandria, VA",
+      "time": "5:30–7 PM",
+      "pickup": "6:45–7:30 PM (estimated)",
+      "rating": 3,
+      "direct_black": 3,
+      "surge_potential": 2,
+      "type": "gala",
+      "tag": "gala • Black 3/5 • Surge 2/5",
+      "profile": "Organizer or local authority listed event",
+      "source": "https://thechamberalx.com/event/merry-membership"
+    },
+    {
+      "day": "Thu",
+      "date": "2026-12-03",
+      "name": "Rosslyn Light the Plaza",
+      "address": "Central Place Plaza, Rosslyn, Arlington, VA",
+      "time": "5–7 PM",
+      "pickup": "6:45–7:30 PM (estimated)",
+      "rating": 3,
+      "direct_black": 2,
+      "surge_potential": 3,
+      "type": "festival",
+      "tag": "festival • Black 2/5 • Surge 3/5",
+      "profile": "Organizer or local authority listed event",
+      "source": "https://www.stayarlington.com/blog/december-in-arlington/"
+    },
+    {
       "day": "Fri",
       "date": "2026-12-04",
       "time": "7 PM",
@@ -289,6 +364,21 @@
       "source": "https://hsema.dc.gov/sites/default/files/dc/sites/hsema/documents/2026%20MSETG%20Calendar_0.pdf",
       "direct_black": 2,
       "surge_potential": 3
+    },
+    {
+      "day": "Fri",
+      "date": "2026-12-04",
+      "name": "ISACA Annual General Meeting & Holiday Gala",
+      "address": "Falls Church Marriott Fairview Park, Falls Church, VA",
+      "time": "6–11 PM",
+      "pickup": "10:30–11:30 PM (estimated)",
+      "rating": 4,
+      "direct_black": 4,
+      "surge_potential": 3,
+      "type": "gala",
+      "tag": "gala • Black 4/5 • Surge 3/5",
+      "profile": "Organizer or local authority listed event",
+      "source": "https://isaca-gwdc.org/event/2026-annual-general-meeting-holiday-gala/"
     },
     {
       "day": "Sat",
@@ -351,6 +441,21 @@
       "surge_potential": 4
     },
     {
+      "day": "Sat",
+      "date": "2026-12-05",
+      "name": "A Very Village Holiday",
+      "address": "Village at Shirlington, Campbell Ave, Arlington, VA",
+      "time": "4–7 PM",
+      "pickup": "6:30–7:45 PM (estimated)",
+      "rating": 3,
+      "direct_black": 2,
+      "surge_potential": 3,
+      "type": "festival",
+      "tag": "festival • Black 2/5 • Surge 3/5",
+      "profile": "Organizer or local authority listed event",
+      "source": "https://www.arlingtonva.us/Government/Programs/Arts/Events/Winter-Arts-Highlight"
+    },
+    {
       "day": "Sun",
       "date": "2026-12-06",
       "time": "7 PM",
@@ -394,6 +499,21 @@
       "source": "https://www.eventbrite.com/d/united-states--district-of-columbia/gala-events/",
       "direct_black": 3,
       "surge_potential": 2
+    },
+    {
+      "day": "Sun",
+      "date": "2026-12-06",
+      "name": "McLean Winterfest",
+      "address": "Langley Shopping Center, 1362 Chain Bridge Rd, McLean, VA",
+      "time": "12:30–4:30 PM",
+      "pickup": "4–5 PM (estimated)",
+      "rating": 3,
+      "direct_black": 2,
+      "surge_potential": 3,
+      "type": "festival",
+      "tag": "festival • Black 2/5 • Surge 3/5",
+      "profile": "Organizer or local authority listed event",
+      "source": "https://mcleantoday.org/events/"
     }
   ]
 }
