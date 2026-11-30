@@ -1,6 +1,6 @@
 {
   "week_label": "Nov 30 – Dec 6, 2026",
-  "generated_at": "2026-11-30T18:49:00Z",
+  "generated_at": "2026-11-30T06:55:37.563Z",
   "region": "Washington, DC • Maryland • Northern Virginia",
   "source": "Organizer calendars, venue ticketing, government and secondary event listings",
   "note": "All pickup windows and scores are estimates. Tentative listings require rechecking; no live surge or airport arrival data. National tree lighting may affect access; check official restrictions.",
@@ -79,6 +79,21 @@
       "source": "https://dc.events/december/",
       "direct_black": 3,
       "surge_potential": 3
+    },
+    {
+      "day": "Tue",
+      "date": "2026-12-01",
+      "name": "Washington Business Hall of Fame",
+      "address": "The Anthem, 901 Wharf St SW, Washington, DC",
+      "time": "5:30–9:30 PM",
+      "pickup": "9:15–10:15 PM (estimated)",
+      "rating": 5,
+      "direct_black": 5,
+      "surge_potential": 4,
+      "type": "gala",
+      "tag": "gala • Black 5/5 • Surge 4/5",
+      "profile": "Business laureates, sponsors and corporate leaders",
+      "source": "https://greaterwashington.ja.org/dA/8a21d0f0de/registrationPdf/2026%20HOF%20Sponsorship%20Levels.pdf?language_id=1"
     },
     {
       "day": "Wed",
@@ -184,6 +199,21 @@
       "tag": "festival • Black 2/5 • Surge 3/5",
       "profile": "Organizer or local authority listed event",
       "source": "https://www.capitalonecenter.com/events"
+    },
+    {
+      "day": "Wed",
+      "date": "2026-12-02",
+      "name": "Comité Tricolore Holiday Solidarity Dinner",
+      "address": "Willard InterContinental, 1401 Pennsylvania Ave NW, Washington, DC",
+      "time": "6:30 PM",
+      "pickup": "8:30–10 PM (end unconfirmed) (estimated)",
+      "rating": 4,
+      "direct_black": 4,
+      "surge_potential": 2,
+      "type": "gala",
+      "tag": "gala • Black 4/5 • Surge 2/5",
+      "profile": "Charity dinner at luxury hotel",
+      "source": "https://washington.intercontinental.com/events-calendar/"
     },
     {
       "day": "Thu",
@@ -304,6 +334,36 @@
       "tag": "festival • Black 2/5 • Surge 3/5",
       "profile": "Organizer or local authority listed event",
       "source": "https://www.stayarlington.com/blog/december-in-arlington/"
+    },
+    {
+      "day": "Thu",
+      "date": "2026-12-03",
+      "name": "Margie Barilla Foundation Gala",
+      "address": "Mayflower Hotel, 1127 Connecticut Ave NW, Washington, DC",
+      "time": "5:30 PM",
+      "pickup": "8:30–10:30 PM (end unconfirmed) (estimated)",
+      "rating": 4,
+      "direct_black": 4,
+      "surge_potential": 2,
+      "type": "gala",
+      "tag": "gala • Black 4/5 • Surge 2/5",
+      "profile": "Charity gala; tickets $99–295.29",
+      "source": "https://www.eventbrite.com/d/dc--washington/gala/?page=0"
+    },
+    {
+      "day": "Thu",
+      "date": "2026-12-03",
+      "name": "HSMAI Member Holiday Celebration",
+      "address": "Expedia Offices, 700 K St NW, Washington, DC",
+      "time": "3–6 PM",
+      "pickup": "5:45–6:30 PM (estimated)",
+      "rating": 3,
+      "direct_black": 3,
+      "surge_potential": 2,
+      "type": "gala",
+      "tag": "gala • Black 3/5 • Surge 2/5",
+      "profile": "Hospitality industry professionals; member event",
+      "source": "https://www.hsmaidc.org/hospitality-networking-events/member-holiday-celebration"
     },
     {
       "day": "Fri",
@@ -454,6 +514,36 @@
       "tag": "festival • Black 2/5 • Surge 3/5",
       "profile": "Organizer or local authority listed event",
       "source": "https://www.arlingtonva.us/Government/Programs/Arts/Events/Winter-Arts-Highlight"
+    },
+    {
+      "day": "Sat",
+      "date": "2026-12-05",
+      "name": "HVH Affair Holiday Gala",
+      "address": "Watergate Hotel, 2650 Virginia Ave NW, Washington, DC",
+      "time": "7 PM–midnight",
+      "pickup": "11:30 PM–12:45 AM (estimated)",
+      "rating": 5,
+      "direct_black": 5,
+      "surge_potential": 3,
+      "type": "gala",
+      "tag": "gala • Black 5/5 • Surge 3/5",
+      "profile": "Black tie; $140 individual and $2000 corporate table",
+      "source": "https://www.horizonvistahospitality.com/hvh-affair.html"
+    },
+    {
+      "day": "Sat",
+      "date": "2026-12-05",
+      "name": "SIA Members Holiday Party",
+      "address": "International Spy Museum, 700 L’Enfant Plaza SW, Washington, DC",
+      "time": "6:30–9:30 PM",
+      "pickup": "9:15–10:15 PM (estimated)",
+      "rating": 4,
+      "direct_black": 4,
+      "surge_potential": 3,
+      "type": "gala",
+      "tag": "gala • Black 4/5 • Surge 3/5",
+      "profile": "International trade professionals; registration full",
+      "source": "https://www.siaed.org/event-6850817"
     },
     {
       "day": "Sun",
